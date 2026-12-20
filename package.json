@@ -59,8 +59,8 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/aiShuiJiaoDeXioShou/dsh-canvas.git"
+    "url": "git+https://github.com/linghedev/dsh-canvas.git"
   },
-  "homepage": "https://github.com/aiShuiJiaoDeXioShou/dsh-canvas#readme",
+  "homepage": "https://github.com/linghedev/dsh-canvas#readme",
   "license": "MIT"
 }

@@ -8,7 +8,7 @@ Design UI mockups visually in the right sidebar, reference any canvas selection 
 
 **English** · [简体中文](README.zh.md)
 
-[![CI](https://github.com/aiShuiJiaoDeXioShou/dsh-canvas/actions/workflows/ci.yml/badge.svg)](https://github.com/aiShuiJiaoDeXioShou/dsh-canvas/actions/workflows/ci.yml)
+[![CI](https://github.com/linghedev/dsh-canvas/actions/workflows/ci.yml/badge.svg)](https://github.com/linghedev/dsh-canvas/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Format: dsh.canvas@1](https://img.shields.io/badge/Format-dsh.canvas%401-4D6BFE.svg)](FORMAT.md)
 [![DSH Plugin](https://img.shields.io/badge/DSH-Plugin-111827.svg)](https://github.com/deepseek-ai/deepseek-harness)
@@ -100,7 +100,7 @@ Design UI mockups visually in the right sidebar, reference any canvas selection 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/aiShuiJiaoDeXioShou/dsh-canvas.git
+git clone https://github.com/linghedev/dsh-canvas.git
 cd dsh-canvas
 ```
 
